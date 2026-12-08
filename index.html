@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#173b2c">
+  <title>Mama Natalie Samosa | Fresh, Crispy Samosas</title>
+  <meta name="description" content="Mama Natalie Samosa in Nairobi sells freshly made, crispy beef, chicken and vegetable samosas for KSh 10 each. Order on WhatsApp.">
+  <style>
+    :root{--green:#173b2c;--green2:#24543e;--gold:#f4b942;--cream:#fff8ec;--ink:#243128}
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:#fff}
+    a{color:inherit;text-decoration:none}
+    .top{background:var(--green);color:#fff;padding:13px 6%;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+    .top small{opacity:.9}.nav{padding:18px 6%;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{font-size:1.35rem;font-weight:800;color:var(--green)}.brand span{color:var(--gold)}
+    .navlinks{display:flex;gap:24px;font-weight:700;font-size:.95rem}.navlinks a:hover{color:#b77912}
+    .btn{display:inline-block;background:var(--gold);color:#2b2417;padding:14px 22px;border-radius:999px;font-weight:800;border:0;cursor:pointer}
+    .btn.green{background:var(--green);color:#fff}.btn:hover{filter:brightness(.96);transform:translateY(-1px)}
+    .hero{background:linear-gradient(110deg,rgba(15,43,30,.94),rgba(15,43,30,.70)),url('https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=1800&q=85') center/cover;color:#fff;padding:90px 6%;min-height:460px;display:flex;align-items:center}
+    .hero-inner{max-width:650px}.eyebrow{color:var(--gold);font-weight:800;letter-spacing:2px;text-transform:uppercase;font-size:.8rem}
+    h1{font-size:clamp(2.6rem,6vw,4.7rem);line-height:1.04;margin:15px 0}.hero p{font-size:1.12rem;line-height:1.7;max-width:540px;color:#f4f1e9}
+    section{padding:68px 6%}.section-head{text-align:center;max-width:650px;margin:0 auto 34px}.section-head h2{font-size:2.2rem;color:var(--green);margin:8px 0}.section-head p{line-height:1.6;color:#68736b}
+    .cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;max-width:1120px;margin:auto}
+    .card{border:1px solid #eee5d7;border-radius:18px;overflow:hidden;background:#fff;box-shadow:0 8px 24px #183b2c0d}
+    .card img{width:100%;height:210px;object-fit:cover;background:var(--cream)}.card-body{padding:20px}
+    .card h3{margin:0 0 8px;color:var(--green);font-size:1.25rem}.card p{color:#68736b;line-height:1.5;min-height:48px;margin:0 0 15px}
+    .price{font-weight:800;color:#a46a0b;margin-bottom:15px}.card .btn{width:100%;text-align:center}
+    .about{background:var(--cream);display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center}
+    .about img{width:100%;height:340px;object-fit:cover;border-radius:20px}.about h2{font-size:2.2rem;color:var(--green);margin:8px 0 15px}.about p{line-height:1.8;color:#59665d}
+    .order{max-width:760px;margin:auto;background:var(--cream);padding:30px;border-radius:20px}
+    .order h2{text-align:center;color:var(--green);margin-top:0}.field{margin:14px 0}.field label{display:block;font-weight:700;margin-bottom:7px}
+    input,select,textarea{width:100%;padding:14px;border:1px solid #d9d4c9;border-radius:10px;font:inherit;background:#fff}
+    textarea{min-height:90px;resize:vertical}.order .btn{width:100%;font-size:1rem;margin-top:8px}
+    .contact{background:var(--green);color:#fff;text-align:center}.contact h2{font-size:2rem;margin:0 0 10px}.contact p{color:#e2eae4;line-height:1.6}
+    footer{padding:22px 6%;background:#10291f;color:#dce7df;text-align:center;font-size:.9rem}
+    .wa-float{position:fixed;right:18px;bottom:18px;background:#20bd5a;color:#fff;padding:14px 18px;border-radius:999px;font-weight:800;box-shadow:0 5px 18px #0003;z-index:10}
+    @media(max-width:760px){.nav{align-items:flex-start}.navlinks{gap:12px;flex-wrap:wrap;font-size:.85rem}.nav>.btn{display:none}.hero{padding-top:70px;padding-bottom:70px}.cards{grid-template-columns:1fr}.about{grid-template-columns:1fr}.about img{height:250px}section{padding:52px 6%}}
+  </style>
+</head>
+<body>
+  <div class="top"><small>Freshly prepared • Crispy • Made with care • Nairobi</small><small>WhatsApp orders: +254 725 439 992</small></div>
+  <nav class="nav">
+    <a class="brand" href="#">MAMA NATALIE <span>SAMOSA</span></a>
+    <div class="navlinks"><a href="#menu">Our Menu</a><a href="#about">About Us</a><a href="#order">Order</a><a href="#contact">Contact</a></div>
+    <a class="btn green" href="https://wa.me/254725439992?text=Hello%2C%20I%20would%20like%20to%20order%20samosas.">Order on WhatsApp</a>
+  </nav>
+
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="eyebrow">A little crunch, a lot of flavour</div>
+      <h1>Fresh, hot & crispy samosas.</h1>
+      <p>Enjoy delicious samosas made with flavourful fillings and a golden, crispy pastry. Choose your favourite and place your order directly on WhatsApp.</p>
+      <a class="btn" href="#order">Order your samosas</a>
+    </div>
+  </header>
+
+  <section id="menu">
+    <div class="section-head"><div class="eyebrow">Made fresh for you</div><h2>Choose your favourite</h2><p>Pick a flavour below, then tell us how many you would like. We'll confirm the price and delivery details on WhatsApp.</p></div>
+    <div class="cards">
+      <article class="card"><img src="https://images.unsplash.com/photo-1601050690117-94f5f6fa8bd7?auto=format&fit=crop&w=900&q=80" alt="Golden crispy samosas"><div class="card-body"><h3>Beef Samosas</h3><p>Savoury, well-seasoned beef filling wrapped in crispy pastry.</p><div class="price">KSh 10 per samosa</div><a class="btn green" href="#order" data-product="Beef Samosas">Order beef</a></div></article>
+      <article class="card"><img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=900&q=80" alt="Freshly cooked samosas"><div class="card-body"><h3>Chicken Samosas</h3><p>Tasty chicken filling with a delicious blend of spices.</p><div class="price">KSh 10 per samosa</div><a class="btn green" href="#order" data-product="Chicken Samosas">Order chicken</a></div></article>
+      <article class="card"><img src="https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?auto=format&fit=crop&w=900&q=80" alt="Vegetable samosas"><div class="card-body"><h3>Vegetable Samosas</h3><p>A flavourful vegetable filling in a light, crunchy pastry.</p><div class="price">KSh 10 per samosa</div><a class="btn green" href="#order" data-product="Vegetable Samosas">Order vegetable</a></div></article>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <img src="https://images.unsplash.com/photo-1601050690117-94f5f6fa8bd7?auto=format&fit=crop&w=1200&q=85" alt="Fresh golden samosas ready to enjoy">
+    <div><div class="eyebrow">Why choose us</div><h2>Good food. Great flavour.</h2><p>Based in Nairobi, we believe a good samosa should be crispy on the outside and full of flavour inside. Enjoy beef, chicken or vegetable samosas for just KSh 10 each. Whether you're ordering a snack for yourself, sharing with family, or planning for an event, we're happy to help.</p><a class="btn green" href="#order">Place an order</a></div>
+  </section>
+
+  <section id="order">
+    <div class="section-head"><div class="eyebrow">Quick and easy ordering</div><h2>Place your order</h2><p>Fill in the details below. Your order will open in WhatsApp so you can send it to us.</p></div>
+    <form class="order" id="orderForm">
+      <h2>Your samosa order</h2>
+      <div class="field"><label for="customer">Your name</label><input id="customer" name="customer" placeholder="Enter your name" required></div>
+      <div class="field"><label for="product">Samosa flavour</label><select id="product" name="product" required><option value="">Choose a flavour</option><option>Beef Samosas</option><option>Chicken Samosas</option><option>Vegetable Samosas</option><option>Mixed flavours</option></select></div>
+      <div class="field"><label for="quantity">Quantity</label><input id="quantity" name="quantity" type="number" min="1" value="10" required></div>
+      <div class="field"><label for="delivery">Pickup or delivery?</label><select id="delivery" name="delivery"><option>Pickup</option><option>Delivery</option></select></div>
+      <div class="field"><label for="location">Delivery location (if delivery)</label><input id="location" name="location" placeholder="Estate, area or landmark"></div>
+      <div class="field"><label for="notes">Extra details (optional)</label><textarea id="notes" name="notes" placeholder="Preferred time or any other request"></textarea></div>
+      <button class="btn green" type="submit">Send order on WhatsApp</button>
+    </form>
+  </section>
+
+  <section class="contact" id="contact">
+    <h2>Ready for a crispy bite?</h2><p>We are based in Nairobi. Message us on WhatsApp to order, arrange pickup or delivery, or ask about a bulk order. Each samosa costs KSh 10.</p>
+    <a class="btn" href="https://wa.me/254725439992?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20your%20samosas.">Chat with us on WhatsApp</a>
+    <p>Call / WhatsApp: <strong>+254 725 439 992</strong></p>
+  </section>
+  <footer>© <span id="year"></span> Mama Natalie Samosa. Made with care.</footer>
+  <a class="wa-float" href="https://wa.me/254725439992?text=Hello%2C%20I%20would%20like%20to%20order%20samosas." aria-label="Order on WhatsApp">WhatsApp Order</a>
+  <script>
+    const form = document.getElementById('orderForm');
+    document.querySelectorAll('[data-product]').forEach(link => link.addEventListener('click', () => {
+      document.getElementById('product').value = link.dataset.product;
+    }));
+    form.addEventListener('submit', function(event) {
+      event.preventDefault();
+      const data = new FormData(form);
+      const message = [
+        'Hello! I would like to place a samosa order.',
+        'Name: ' + data.get('customer'),
+        'Flavour: ' + data.get('product'),
+        'Quantity: ' + data.get('quantity'),
+        'Order type: ' + data.get('delivery'),
+        'Location: ' + (data.get('location') || 'Not provided'),
+        'Extra details: ' + (data.get('notes') || 'None')
+      ].join('\n');
+      window.open('https://wa.me/254725439992?text=' + encodeURIComponent(message), '_blank');
+    });
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
